@@ -85,12 +85,6 @@ fun AccountScreen(vm: PasoAVozViewModel, requireLogin: Boolean, onBack: () -> Un
                 Text("Continuar sin cuenta")
             }
         }
-        Text(
-            (if (requireLogin) "La cuenta de terapeuta es obligatoria. " else "La cuenta es opcional para pacientes. ") +
-                    "Puedes tener varias cuentas en este teléfono. Se guardan solo aquí (la contraseña se guarda cifrada) " +
-                    "y no se sincronizan con otros dispositivos.",
-            fontSize = 13.sp, textAlign = TextAlign.Center
-        )
     }
 }
 
