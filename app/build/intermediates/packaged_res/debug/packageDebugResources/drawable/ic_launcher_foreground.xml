@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp" android:height="108dp"
+    android:viewportWidth="108" android:viewportHeight="108">
+    <!-- Globo de diálogo (la voz) -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M36,30 h36 a10,10 0 0 1 10,10 v18 a10,10 0 0 1 -10,10 h-22 l-14,12 v-12 a10,10 0 0 1 -10,-10 v-18 a10,10 0 0 1 10,-10 z" />
+    <!-- Barras que suben como escalones (el paso) y como volumen (la voz) -->
+    <path
+        android:strokeColor="#2F5BBF"
+        android:strokeWidth="6"
+        android:strokeLineCap="round"
+        android:pathData="M37.5,58 V56 M48.5,58 V50 M59.5,58 V44 M70.5,58 V38" />
+</vector>
